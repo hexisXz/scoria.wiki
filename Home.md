@@ -1,5 +1,9 @@
 Welcome to the hexpmg wiki!
 
+## how to install
+
+type `git clone https://github.com/hexisXz/hexpmg.git` then type `cd hexpmg` and once you are in the folder type `chmod +x install && ./install`
+
 ## commands
 
 `-i` install a program that is the only command at the moment.
