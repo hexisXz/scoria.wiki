@@ -6,9 +6,9 @@ type `git clone https://github.com/hexisXz/hexpmg.git` then type `cd hexpmg` and
 
 ## commands
 
-`-i` install a program that is the only command at the moment.
+type `-i` install a program `-R` to remove a program or `-h` to list all of the commands.
 
 
 ## how it works
 
-hexpmg searches for the app you want to download and then downloads the pkg file. the pkg file tells hexpmg how and where to install the program.
+hexpmg runs the pkg file that is associated with the program you want to install. the pkg file has the instructions to install/configure the program.
