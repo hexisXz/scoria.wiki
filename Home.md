@@ -18,4 +18,8 @@ and in the pkgconfig() function put `if [ "$pkginstall" == "exe" ]; then
 	fi` btw make sure you call the function at the end of the file and that the name of the package is the same as the folder.
 
 ## pkmgr
-if you want to install a program from a package manager such as cargo make sure you add these three things to the pkg file `dependencies="cargo"` `pkginstall="pkgmgr"` `pkmgr="cargo"`
+if you want to install a program from a package manager such as cargo make sure you add these three things to the pkg file `dependencies="cargo"` `pkginstall="pkgmgr"` `pkmgr="cargo"` then add this inside of the pkgconfig() function `if command -v $pkmgr >/dev/null; then
+		$pkmgr install $pkgname
+	else
+	    sudo apt install $pkmgr && $pkmgr install $pkgname
+	fi`
