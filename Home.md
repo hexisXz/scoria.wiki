@@ -10,4 +10,9 @@ type `-i` install a program `-R` to remove a program or `-h` to list all of the 
 hexpmg runs the pkg file that is associated with the program you want to install. the pkg file has the instructions to install/configure the program.
 
 
-## how to upload packages 
+## how to make a pkg file
+
+if you simply want to git clone a project and move the program to /bin you have to write `pkginstall='exe'` under dependencies=""
+and in the pkgconfig() function put `if [ "$pkginstall" == "exe" ]; then
+		chmod +x ~/$pkgname/$pkgname && sudo mv ~/$pkgname/$pkgname /bin 
+	fi`
