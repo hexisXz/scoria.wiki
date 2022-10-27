@@ -15,4 +15,4 @@ hexpmg runs the pkg file that is associated with the program you want to install
 if you simply want to git clone a project and move the program to /bin you have to write `pkginstall='exe'` under dependencies=""
 and in the pkgconfig() function put `if [ "$pkginstall" == "exe" ]; then
 		chmod +x ~/$pkgname/$pkgname && sudo mv ~/$pkgname/$pkgname /bin 
-	fi`
+	fi` btw make sure you call the function at the end of the file and that the name of the package is the same as the folder.
