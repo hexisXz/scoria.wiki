@@ -3,6 +3,7 @@ Welcome to the hexpmg wiki!
 ## commands
 
 `-i` install a program `-R` to remove a program or `-h` to list all of the commands.
+new commands: `-RAP` Remove All Pkgs this does NOT remove the programs that you installed with hexpmg. RAP removes all the -pkg files that are used to install the programs you want. you should run this command after you install a program because they are made to be used once after you install a program. so if you don't want a ton of pkg files sitting in your home Directory run `-RAP`.
 
 
 ## how it works
