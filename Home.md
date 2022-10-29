@@ -2,7 +2,7 @@ Welcome to the hexpmg wiki!
 
 ## commands
 
-type `-i` install a program `-R` to remove a program or `-h` to list all of the commands.
+`-i` install a program `-R` to remove a program or `-h` to list all of the commands.
 
 
 ## how it works
