@@ -31,3 +31,7 @@ if you want to install a program from a package manager such as cargo make sure 
 
 ## hexpmg repo
 so you made your pkg file now where do you put it? well you have come to the right place, at the moment i don't really have a way for people to upload their pkg files to the repo but if you want to see what is inside it here is the link `https://github.com/hexisXz/hexpmg-repo` i will update this soon.
+
+
+## hexpmg-repo.latest 
+hexpmg-repo.latest is the hexpmg repo with the latest pkg files. things could break so i would recommend using the normal hexpmg repo but pkg's will be held back a week or two to make sure everything works fine.
