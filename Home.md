@@ -33,8 +33,6 @@ if you want to install a program from a package manager such as cargo make sure 
 	    sudo apt install $pkmgr && $pkmgr install $pkgname
 	fi`
 
-## hexpmg repo
-so you made your pkg file now where do you put it? well you have come to the right place, at the moment i don't really have a way for people to upload their pkg files to the repo but if you want to see what is inside it here is the link `https://github.com/hexisXz/hexpmg-repo` i will update this soon.
 
 
 ## hexpmg-repo.latest 
