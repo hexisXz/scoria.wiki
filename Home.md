@@ -1,5 +1,9 @@
 Welcome to the hexpmg wiki!
 
+## hexpmg is not a replacement 
+hexpmg is not a replacement for your distros package manager. hexpmg is only used for downloading and compiling programs from source so you don't have to. note hexpmg wont have every program in it's repos so hexpmg is NOT a replacement.
+
+
 ## commands
 
 `-i` install a program `-R` to remove a program or `-h` to list all of the commands.
