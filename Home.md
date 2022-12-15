@@ -15,7 +15,7 @@ new commands: `-RAP` Remove All Pkgs this does NOT remove the programs that you 
 hexpmg runs the pkg file that is associated with the program you want to install. the pkg file has the instructions to install/configure the program.
 
 ## Bugs
-you may encounter an error when reinstalling or updating a program like this fatal: destination path 'name of program' already exists and is not an empty directory. this is not really a problem. to fix this just remove the folder that was installed with the program and it should work. oh and don't forget to run hexpmg -RAP first.
+you may encounter an error when reinstalling or updating a program like this ERROR: Wrong url. this is not really a problem. to fix this just run hexpmg -RAP.
 
 
 ## how to make a pkg file
