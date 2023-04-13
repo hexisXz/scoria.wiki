@@ -7,15 +7,12 @@ hexpmg is not a replacement for your distros package manager. hexpmg is only use
 ## commands
 
 `-i` install a program `-R` to remove a program or `-h` to list all of the commands.
-new commands: `-RAP` Remove All Pkgs this does NOT remove the programs that you installed with hexpmg. RAP removes all the -pkg files that are used to install the programs you want. you should run this command after you install a program because they are made to be used once after you install a program. so if you don't want a ton of pkg files sitting in your home Directory run `-RAP`. and if you want to update a program just run `hexpmg -Up` "name of program".
+new commands: `hexpmg -Up` "name of program" to update a program.
 
 
 ## how it works
 
 hexpmg runs the pkg file that is associated with the program you want to install. the pkg file has the instructions to install/configure the program.
-
-## Bugs
-you may encounter an error when reinstalling or updating a program like this ERROR: Wrong url. this is not really a problem. to fix this just run hexpmg -RAP.
 
 
 ## how to make a pkg file
@@ -33,7 +30,3 @@ if you want to install a program from a package manager such as cargo make sure 
 	    sudo apt install $pkmgr && $pkmgr install $pkgname
 	fi`
 
-
-
-## hexpmg-repo.latest 
-hexpmg-repo.latest is the hexpmg repo with the latest pkg files. things could break so i would recommend using the normal hexpmg repo but pkg's will be held back a week or two to make sure everything works fine.
