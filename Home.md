@@ -1,18 +1,18 @@
-Welcome to the hexpmg wiki!
+Welcome to the scoria wiki!
 
-## hexpmg is not a replacement 
-hexpmg is not a replacement for your distros package manager. hexpmg is only used for downloading and compiling programs from source so you don't have to. note hexpmg wont have every program in it's repos so hexpmg is NOT a replacement.
+## scoria is not a replacement 
+scoria is not a replacement for your distros package manager. scoria is only used for downloading and compiling programs from source so you don't have to. note scoria wont have every program in it's repos so scoria is NOT a replacement.
 
 
 ## commands
 
 `-i` install a program `-R` to remove a program or `-h` to list all of the commands.
-new commands: `hexpmg -Up` "name of program" to update a program.
+new commands: `scoria -UP` "name of program" to update a program.
 
 
 ## how it works
 
-hexpmg runs the pkg file that is associated with the program you want to install. the pkg file has the instructions to install/configure the program.
+scoria runs the pkg file that is associated with the program you want to install. the pkg file has the instructions to install/configure the program.
 
 
 ## how to make a pkg file
